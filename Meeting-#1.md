@@ -1,7 +1,7 @@
 # Tasks:
-1. Frontend creation (Feb. 1)
-2. Model creation and training (Feb. 13)
-3. Plan for integration API (Feb. 13)
+1. [ ] Frontend creation (Feb. 1)
+2. [ ] Model creation and training (Feb. 13)
+3. [ ] Plan for integration API (Feb. 13)
 
 # Notes
 * We want to integrate all the _normal_ input methods to the project
