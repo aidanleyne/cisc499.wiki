@@ -5,18 +5,18 @@
 3. Plan for integration API (Feb. 13)
 
 ## Notes
-* We want to integrate all the _normal_ input methods to the project
-** If time allows, we may want to try some other devices
-* In the second part of the project, we will integrate and test our work
-* We will need to find a solution to add data to the model as it is collected
-** Have the data ready to be saved to a text file
-** Data can be exported from the current session
-*** We want to be able to input the model 
-* We have a few different options for machines
-** Queen's Cluster
-** Aidan's Machine
-** Ethan's Laptop
-** ED's Old Server
+- We want to integrate all the _normal_ input methods to the project
+* If time allows, we may want to try some other devices
+- In the second part of the project, we will integrate and test our work
+- We will need to find a solution to add data to the model as it is collected
+* Have the data ready to be saved to a text file
+* Data can be exported from the current session
++ We want to be able to input the model 
+- We have a few different options for machines
+* Queen's Cluster
+* Aidan's Machine
+* Ethan's Laptop
+* ED's Old Server
 
 ## Links:
 1. [Datasets](https://userinterfaces.aalto.fi/136Mkeystrokes/)
