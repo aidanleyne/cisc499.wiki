@@ -18,7 +18,7 @@
 ** ED's Old Server
 
 # Links:
-1. [Datasets](https://userinterfaces.aalto.fi/136Mkeystrokes/)
-2. [Observations on Typing from 136 Million Keystrokes](https://dl.acm.org/doi/pdf/10.1145/3173574.3174220)
-3. [How do People Type on Mobile Devices?](https://dl.acm.org/doi/10.1145/3338286.3340120)
-4. [Am I Unique?](https://amiunique.org)
+[Datasets](https://userinterfaces.aalto.fi/136Mkeystrokes/)
+[Observations on Typing from 136 Million Keystrokes](https://dl.acm.org/doi/pdf/10.1145/3173574.3174220)
+[How do People Type on Mobile Devices?](https://dl.acm.org/doi/10.1145/3338286.3340120)
+[Am I Unique?](https://amiunique.org)
