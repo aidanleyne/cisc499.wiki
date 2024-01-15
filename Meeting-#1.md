@@ -5,8 +5,8 @@
 3. Plan for integration API (Feb. 13)
 
 ## Notes
-** We want to integrate all the _normal_ input methods to the project
-* If time allows, we may want to try some other devices
+* We want to integrate all the _normal_ input methods to the project
+** If time allows, we may want to try some other devices
 ** In the second part of the project, we will integrate and test our work
 * We will need to find a solution to add data to the model as it is collected
 ** Have the data ready to be saved to a text file
