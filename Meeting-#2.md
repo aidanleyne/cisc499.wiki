@@ -10,9 +10,7 @@
 
 # Tasks:
 0. [ ] Understand Phase Image Generation (Feb. 1)
-1. [ ] Frontend creation (Feb. 1)
-2. [ ] Model creation and training (Feb. 13)
-3. [ ] Plan for integration API (Feb. 13)
+
 
 # Notes
 * We may be able to make use of LLMs to help us understand some of the steps.
