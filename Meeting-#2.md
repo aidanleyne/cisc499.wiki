@@ -11,7 +11,6 @@
 # Tasks:
 0. [ ] Understand Phase Image Generation (Feb. 1)
 
-
 # Notes
 * We may be able to make use of LLMs to help us understand some of the steps.
 * This could be use as the second step verification after email and password entry
