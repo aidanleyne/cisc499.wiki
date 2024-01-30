@@ -9,7 +9,7 @@
 	- It makes sense now. Obviously, training the model is not captured in the flow but otherwise it's ok.
 
 # Tasks:
-0. [ ] Understand Phase Image Generation (Feb. 1)
+0. [ ] Understand Phase Image Generation (~~Feb. 1~~ Feb. 9)
 
 # Notes
 * We may be able to make use of LLMs to help us understand some of the steps.
