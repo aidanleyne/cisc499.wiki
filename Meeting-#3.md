@@ -6,9 +6,9 @@
     - This is done purely to help focus time/resources on core objectives
 
 # Tasks:
-0. [-] Create meeting points/questions for vmonaco (Jan. 30)
+0. [.] Create meeting points/questions for vmonaco (Jan. 30)
 3. [ ] Generate a first phased image (Jan. 31)
-1. [-] Formally Reach-out to vmonaco (Jan. 30)
+1. [.] Formally Reach-out to vmonaco (Jan. 30)
 2. [ ] Continue and potentially finalize front-end test page (Feb. 4)
 4. [ ] Further understand process behind pixel shading in phased images (Feb. 4)
 
