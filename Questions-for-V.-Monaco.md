@@ -1,9 +1,10 @@
 # Questions
 ## Ethan
-1. [ ] 
+1. [ ] Where are you getting the positive for the triplet loss?
+2. [ ] Can you elaborate a little on how the Phase Image graphs are shaded?
 
 ## Danel
-1. [ ]
+1. [ ] We have our design graph, can you take a quick look and let us know if you see anything inherently wrong?
 
 ## Aidan
 1. [ ] How did you balance the front-end and backend processing
