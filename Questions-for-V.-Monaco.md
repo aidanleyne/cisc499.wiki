@@ -1,9 +1,9 @@
-#Questions
-##Ethan
-[ ] 
+# Questions
+## Ethan
+1. [ ] 
 
-##Danel
-[ ]
+## Danel
+1. [ ]
 
-##Aidan
-[ ]
+## Aidan
+1. [ ]
