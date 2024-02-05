@@ -7,10 +7,10 @@
 
 # Tasks:
 0. [x] Create meeting points/questions for vmonaco (Jan. 30)
-3. [ ] Generate a first phased image (Jan. ~~30~~ 31)
+3. [x] Generate a first phased image (Jan. ~~30~~ 31)
 1. [x] Formally Reach-out to vmonaco (Jan. ~~31~~ 30)
-2. [ ] Continue and potentially finalize front-end test page (Feb. 4)
-4. [ ] Further understand process behind pixel shading in phased images (Feb. 4)
+2. [ ] Continue and potentially finalize front-end test page (~~Feb. 4~~ #5)
+4. [x] Further understand process behind pixel shading in phased images (Feb. 4)
 
 
 # Notes
